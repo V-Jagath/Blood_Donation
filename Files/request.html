@@ -245,41 +245,6 @@
             </div>
         </div>
     </section>
-    <!-- Success Alert -->
-<div id="contactSuccessAlert"
-    class="fixed top-20 left-1/2 transform -translate-x-1/2 bg-green-500 text-white px-6 py-4 rounded-lg shadow-lg opacity-0 transition-opacity duration-500 z-50">
-    <div class="flex items-center space-x-2">
-        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
-            <path fill-rule="evenodd"
-                d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                clip-rule="evenodd" />
-        </svg>
-        <span>Blood request submitted successfully! We'll notify compatible donors.</span>
-    </div>
-</div>
-
-<script>
-  // Function to show the success alert
-  function showSuccessAlert() {
-    const alert = document.getElementById("contactSuccessAlert");
-    alert.classList.remove("opacity-0");
-    alert.classList.add("opacity-100");
-
-    // Hide automatically after 3 seconds
-    setTimeout(() => {
-      alert.classList.remove("opacity-100");
-      alert.classList.add("opacity-0");
-    }, 3000);
-  }
-
-  // Example: call this after form submission
-  document.addEventListener("DOMContentLoaded", () => {
-    // Demo: show alert after 1 second
-    setTimeout(showSuccessAlert, 1000);
-  });
-</script>
-
-
    <!-- Footer -->
     <footer class="bg-black text-white py-12">
         <div class="max-w-7xl mx-auto px-4">
