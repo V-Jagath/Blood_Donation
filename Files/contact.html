@@ -28,7 +28,7 @@
 
 <body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300">
     <!-- Navigation -->
-    <nav class=" transparent bg-gradient-to-bl from-gray-500 to-black text-white font-bold sticky top-0 z-50 ">
+    <nav class="shadow-2xl transparent bg-gradient-to-bl from-gray-500 to-black text-white font-bold sticky top-0 z-50 ">
         <div class="">
             <div class="flex items-center justify-between p-5">
                 <div class="flex gap-2 items-center mx-1">
@@ -267,27 +267,6 @@
         <span>Message sent successfully! We'll get back to you soon.</span>
     </div>
 </div>
-
-<script>
-  // Function to show the success alert
-  function showSuccessAlert() {
-    const alert = document.getElementById("contactSuccessAlert");
-    alert.classList.remove("opacity-0");
-    alert.classList.add("opacity-100");
-
-    // Hide automatically after 3 seconds
-    setTimeout(() => {
-      alert.classList.remove("opacity-100");
-      alert.classList.add("opacity-0");
-    }, 3000);
-  }
-
-  // Example: call this after form submission
-  document.addEventListener("DOMContentLoaded", () => {
-    // Demo: show alert after 1 second
-    setTimeout(showSuccessAlert, 1000);
-  });
-</script>
     <!-- Footer -->
     <footer class="bg-black text-white py-12">
         <div class="max-w-7xl mx-auto px-4">
