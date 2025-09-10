@@ -1,10 +1,13 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Request Blood - BloodLife</title>
-    <meta name="description" content="Request blood for patients in need. Find compatible donors in your area quickly and easily.">
+    <meta name="description"
+        content="Request blood for patients in need. Find compatible donors in your area quickly and easily.">
+    <link rel="shortcut icon" href="Assets/Logo/favicon.ico" type="image/x-icon">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -23,9 +26,12 @@
         }
     </script>
 </head>
+
 <body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300">
-     <!-- Navigation -->
-    <nav class=" transparent bg-gradient-to-bl from-gray-500 to-black text-white font-bold sticky top-0 z-50 ">
+
+    <!-- Navigation -->
+    <nav
+        class="shadow-2xl transparent bg-gradient-to-bl from-gray-500 to-black text-white font-bold sticky top-0 z-50 ">
         <div class="">
             <div class="flex items-center justify-between p-5">
                 <div class="flex gap-2 items-center mx-1">
@@ -34,14 +40,14 @@
                     </div>
                     <span class="text-2xl font-extrabold text-white">LifeGuard</span>
                 </div>
-
                 <!-- Desktop Menu -->
                 <div class="hidden md:flex space-x-7">
-                    <a href="index.html"
-                        class="nav-link hover:text-red-600 font-bold ml-12">Home</a>
-                    <a href="why-donate.html" class="nav-link nav-link hover:text-red-600 font-bold ">Why Donate</a>
+                    <a href="../index.html" class="nav-link hover:text-red-600 font-bold ml-12">Home</a>
+                    <a href="why-donate.html" class="nav-link hover:text-red-600 font-bold ">Why
+                        Donate</a>
                     <a href="register.html" class="nav-link hover:text-red-600 font-bold">Register</a>
-                    <a href="request.html" class="nav-link active text-red-600 hover:text-red-600 font-bold">Find Donor</a>
+                    <a href="request.html" class="nav-link active text-red-600  hover:text-red-600 font-bold">Find
+                        Donor</a>
                     <a href="compatibility.html" class="nav-link hover:text-red-600 font-bold">Compatibility</a>
                     <a href="events.html" class="nav-link hover:text-red-600 font-bold">Events</a>
                     <a href="awareness.html" class="nav-link hover:text-red-600 font-bold">Awareness</a>
@@ -49,9 +55,13 @@
                     <a href="about.html" class="nav-link hover:text-red-600 font-bold">About</a>
                     <a href="contact.html" class="nav-link hover:text-red-600 font-bold">Contact</a>
                 </div>
-                <!-- Mobile Menu Button -->
+                <!-- Mobile Menu Toggle -->
+                <!-- Hidden checkbox -->
+                <input type="checkbox" id="menu-toggle" class="hidden peer" />
+
+                <!-- Mobile Menu Button (always visible) -->
                 <label for="menu-toggle"
-                    class="md:hidden p-2 rounded-lg  text-white transition-colors duration-300 cursor-pointer">
+                    class="md:hidden p-2 rounded-lg text-white transition-colors duration-300 cursor-pointer fixed top-4 right-4 z-50 bg-black">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                             d="M4 6h16M4 12h16M4 18h16"></path>
@@ -59,179 +69,219 @@
                 </label>
 
                 <!-- Mobile Menu -->
-                <div class="hidden peer-checked:block pb-4 md:hidden">
-                    <div class="flex flex-col space-y-2">
-                        <a href="index.html" class="nav-link hover:text-red-600 font-semibold py-2">Home</a>
-                        <a href="why-donate.html" class="nav-link py-2 hover:text-red-600 font-bold">Why Donate</a>
-                        <a href="register.html" class="nav-link py-2 hover:text-red-600 font-bold">Register</a>
-                        <a href="request.html" class="nav-link py-2 active text-red-600 hover:text-red-600 font-bold">Find Donor</a>
+                <div
+                    class="hidden peer-checked:block fixed top-0 left-0 w-3/4 h-screen bg-white shadow-lg z-40 overflow-y-auto md:hidden transition-transform duration-300">
+                    <div class="flex flex-col space-y-2 p-6">
+                        <a href="../index.html" class="nav-link  text-black font-bold py-2">Home</a>
+                        <a href="why-donate.html" class="nav-link py-2 text-black hover:text-red-600 font-bold">Why
+                            Donate</a>
+                        <a href="register.html"
+                            class="nav-link py-2 text-black hover:text-red-600 font-bold">Register</a>
+                        <a href="request.html"
+                            class="nav-link active text-red-600  py-2 text-black hover:text-red-600 font-bold">Find
+                            Donor</a>
                         <a href="compatibility.html"
-                            class="nav-link py-2 hover:text-red-600 font-bold">Compatibility</a>
-                        <a href="events.html" class="nav-link py-2 hover:text-red-600 font-bold">Events</a>
-                        <a href="awareness.html" class="nav-link py-2 hover:text-red-600 font-bold">Awareness</a>
-                        <a href="stories.html" class="nav-link py-2 hover:text-red-600 font-bold">Stories</a>
-                        <a href="about.html" class="nav-link py-2 hover:text-red-600 font-bold">About</a>
-                        <a href="contact.html" class="nav-link py-2 hover:text-red-600 font-bold">Contact</a>
+                            class="nav-link text-black py-2 hover:text-red-600 font-bold">Compatibility</a>
+                        <a href="events.html" class="nav-link text-black py-2 hover:text-red-600 font-bold">Events</a>
+                        <a href="awareness.html"
+                            class="nav-link text-black py-2 hover:text-red-600 font-bold">Awareness</a>
+                        <a href="stories.html" class="nav-link text-black py-2 hover:text-red-600 font-bold">Stories</a>
+                        <a href="about.html" class="nav-link text-black py-2 hover:text-red-600 font-bold">About</a>
+                        <a href="contact.html" class="nav-link text-black py-2 hover:text-red-600 font-bold">Contact</a>
                     </div>
                 </div>
             </div>
     </nav>
 
-
     <!-- Hero Section -->
-    <section class="py-10 bg-gradient-to-br from-red-50 via-white to-pink-50 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900">
+    <section
+        class="py-10 bg-gradient-to-br from-red-50 via-white to-pink-50 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900">
         <div class="max-w-7xl mx-auto px-4 text-center">
             <div class="animate-fade-in">
-                <h1 class="text-5xl md:text-6xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-red-600 to-pink-600">
+                <h1
+                    class="text-5xl md:text-6xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-red-600 to-pink-600">
                     Find Blood Donors
                 </h1>
                 <p class="text-xl md:text-2xl text-gray-600 dark:text-gray-300 mb-12 max-w-4xl mx-auto">
-                    Connect with verified blood donors in your area. Submit your request and get matched with compatible donors quickly.
+                    Connect with verified blood donors in your area. Submit your request and get matched with compatible
+                    donors quickly.
                 </p>
             </div>
         </div>
     </section>
 
-        <!-- Blood Request Form -->
-        <section class="form-section p-6 md:p-8 animate-slide-up">
-            <h2 class="text-2xl font-bold mb-8 text-center text-gray-800">Submit Blood Request</h2>
-            
-            <form class="space-y-6">
-                <!-- Patient Information -->
-                <div>
-                    <h3 class="text-lg font-semibold text-gray-800 mb-4 pb-2 border-b border-gray-200 flex items-center">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
-                        </svg>
-                        Patient Information
-                    </h3>
-                    
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <div>
-                            <label for="patientName" class="block text-sm font-medium text-gray-700 mb-2">Patient Name *</label>
-                            <input type="text" id="patientName" name="patientName" class="rounded-2xl form-input w-full px-4 py-3 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-red-400" required placeholder="John Doe">
-                            <div class="text-red-500  text-sm mt-1 hidden">Please enter patient's name</div>
-                        </div>
+    <!-- Blood Request Form -->
+    <section class="form-section p-6 md:p-8 animate-slide-up">
+        <h2 class="text-2xl font-bold mb-8 text-center text-gray-800">Submit Blood Request</h2>
 
-                        <div>
-                            <label for="bloodGroupNeeded" class="block text-sm font-medium text-gray-700 mb-2">Blood Group Needed *</label>
-                            <select id="bloodGroupNeeded" name="bloodGroupNeeded" class="rounded-2xl form-input w-full px-4 py-3 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-red-400" required>
-                                <option value="">Select Blood Group</option>
-                                <option value="A+">A+</option>
-                                <option value="A-">A-</option>
-                                <option value="B+">B+</option>
-                                <option value="B-">B-</option>
-                                <option value="AB+">AB+</option>    
-                                <option value="AB-">AB-</option>
-                                <option value="O+">O+</option>
-                                <option value="O-">O-</option>
-                            </select>
-                            <div class="text-red-500 text-sm mt-1 hidden">Please select blood group</div>
-                        </div>
+        <form class="space-y-6">
+            <!-- Patient Information -->
+            <div>
+                <h3 class="text-lg font-semibold text-gray-800 mb-4 pb-2 border-b border-gray-200 flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 text-red-600" fill="none"
+                        viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                    </svg>
+                    Patient Information
+                </h3>
 
-                        <div>
-                            <label for="unitsNeeded" class="block text-sm font-medium text-gray-700 mb-2">Units Needed *</label>
-                            <input type="number" id="unitsNeeded" name="unitsNeeded" min="1" max="10" class="rounded-2xl form-input w-full px-4 py-3 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-red-400" required placeholder="1-10">
-                            <div class="text-red-500 text-sm mt-1 hidden">Please enter units needed (1-10)</div>
-                        </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="patientName" class="block text-sm font-medium text-gray-700 mb-2">Patient Name
+                            *</label>
+                        <input type="text" id="patientName" name="patientName"
+                            class="rounded-2xl form-input w-full px-4 py-3 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-red-400"
+                            required placeholder="John Doe">
+                        <div class="text-red-500  text-sm mt-1 hidden">Please enter patient's name</div>
+                    </div>
 
-                        <div>
-                            <label for="urgency" class="block text-sm font-medium text-gray-700 mb-2">Urgency Level *</label>
-                            <select id="urgency" name="urgency" class=" rounded-2xl form-input w-full px-4 py-3 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-red-400" required>
-                                <option value="">Select Urgency</option>
-                                <option value="emergency">Emergency (Within 24 hours)</option>
-                                <option value="urgent">Urgent (Within 3 days)</option>
-                                <option value="normal">Normal (Within a week)</option>
-                            </select>
-                            <div class="text-red-500 text-sm mt-1 hidden">Please select urgency level</div>
-                        </div>
+                    <div>
+                        <label for="bloodGroupNeeded" class="block text-sm font-medium text-gray-700 mb-2">Blood Group
+                            Needed *</label>
+                        <select id="bloodGroupNeeded" name="bloodGroupNeeded"
+                            class="rounded-2xl form-input w-full px-4 py-3 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-red-400"
+                            required>
+                            <option value="">Select Blood Group</option>
+                            <option value="A+">A+</option>
+                            <option value="A-">A-</option>
+                            <option value="B+">B+</option>
+                            <option value="B-">B-</option>
+                            <option value="AB+">AB+</option>
+                            <option value="AB-">AB-</option>
+                            <option value="O+">O+</option>
+                            <option value="O-">O-</option>
+                        </select>
+                        <div class="text-red-500 text-sm mt-1 hidden">Please select blood group</div>
+                    </div>
+
+                    <div>
+                        <label for="unitsNeeded" class="block text-sm font-medium text-gray-700 mb-2">Units Needed
+                            *</label>
+                        <input type="number" id="unitsNeeded" name="unitsNeeded" min="1" max="10"
+                            class="rounded-2xl form-input w-full px-4 py-3 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-red-400"
+                            required placeholder="1-10">
+                        <div class="text-red-500 text-sm mt-1 hidden">Please enter units needed (1-10)</div>
+                    </div>
+
+                    <div>
+                        <label for="urgency" class="block text-sm font-medium text-gray-700 mb-2">Urgency Level
+                            *</label>
+                        <select id="urgency" name="urgency"
+                            class=" rounded-2xl form-input w-full px-4 py-3 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-red-400"
+                            required>
+                            <option value="">Select Urgency</option>
+                            <option value="emergency">Emergency (Within 24 hours)</option>
+                            <option value="urgent">Urgent (Within 3 days)</option>
+                            <option value="normal">Normal (Within a week)</option>
+                        </select>
+                        <div class="text-red-500 text-sm mt-1 hidden">Please select urgency level</div>
                     </div>
                 </div>
+            </div>
 
-                <!-- Hospital Information -->
-                <div>
-                    <h3 class="text-lg font-semibold text-gray-800 mb-4 pb-2 border-b border-gray-200 flex items-center">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
-                        </svg>
-                        Hospital Information
-                    </h3>
-                    
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <div>
-                            <label for="hospitalName" class="block text-sm font-medium text-gray-700 mb-2">Hospital Name *</label>
-                            <input type="text" id="hospitalName" name="hospitalName" class="rounded-2xl form-input w-full px-4 py-3 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-red-400" required placeholder="General Hospital">
-                            <div class="text-red-500 text-sm mt-1 hidden">Please enter hospital name</div>
-                        </div>
+            <!-- Hospital Information -->
+            <div>
+                <h3 class="text-lg font-semibold text-gray-800 mb-4 pb-2 border-b border-gray-200 flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 text-red-600" fill="none"
+                        viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                    </svg>
+                    Hospital Information
+                </h3>
 
-                        <div>
-                            <label for="contactNumber" class="block text-sm font-medium text-gray-700 mb-2">Contact Number *</label>
-                            <input type="tel" id="contactNumber" name="contactNumber" class="form-input rounded-2xl w-full px-4 py-3 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-red-400" required placeholder="+1 234 567 890">
-                            <div class="text-red-500 text-sm mt-1 hidden">Please enter a valid contact number</div>
-                        </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="hospitalName" class="block text-sm font-medium text-gray-700 mb-2">Hospital Name
+                            *</label>
+                        <input type="text" id="hospitalName" name="hospitalName"
+                            class="rounded-2xl form-input w-full px-4 py-3 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-red-400"
+                            required placeholder="General Hospital">
+                        <div class="text-red-500 text-sm mt-1 hidden">Please enter hospital name</div>
+                    </div>
+
+                    <div>
+                        <label for="contactNumber" class="block text-sm font-medium text-gray-700 mb-2">Contact Number
+                            *</label>
+                        <input type="tel" id="contactNumber" name="contactNumber"
+                            class="form-input rounded-2xl w-full px-4 py-3 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-red-400"
+                            required placeholder="+1 234 567 890">
+                        <div class="text-red-500 text-sm mt-1 hidden">Please enter a valid contact number</div>
                     </div>
                 </div>
+            </div>
 
-                <!-- Location -->
-                <div>
-                    <h3 class="text-lg font-semibold text-gray-800 mb-4 pb-2 border-b border-gray-200 flex items-center">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                        </svg>
-                        Location Details
-                    </h3>
-                    
-                    <div class="space-y-6">
-                        <div>
-                            <label for="hospitalAddress" class="block text-sm font-medium text-gray-700 mb-2">Hospital Address *</label>
-                            <textarea id="hospitalAddress" name="hospitalAddress" rows="3" class="rounded-2xl form-input w-full px-4 py-3 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-red-400" required placeholder="Full hospital address including street, city, and zip code"></textarea>
-                            <div class="text-red-500 text-sm mt-1 hidden">Please enter hospital address</div>
-                        </div>
+            <!-- Location -->
+            <div>
+                <h3 class="text-lg font-semibold text-gray-800 mb-4 pb-2 border-b border-gray-200 flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 text-red-600" fill="none"
+                        viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                    Location Details
+                </h3>
 
-                        <!-- Additional Information -->
-                        <div>
-                            <label for="additionalInfo" class="block text-sm font-medium text-gray-700 mb-2">Additional Information</label>
-                            <textarea id="additionalInfo" name="additionalInfo" rows="3" class="form-input rounded-2xl w-full px-4 py-3 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-red-400" placeholder="Any specific requirements or additional details..."></textarea>
-                        </div>
+                <div class="space-y-6">
+                    <div>
+                        <label for="hospitalAddress" class="block text-sm font-medium text-gray-700 mb-2">Hospital
+                            Address *</label>
+                        <textarea id="hospitalAddress" name="hospitalAddress" rows="3"
+                            class="rounded-2xl form-input w-full px-4 py-3 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-red-400"
+                            required
+                            placeholder="Full hospital address including street, city, and zip code"></textarea>
+                        <div class="text-red-500 text-sm mt-1 hidden">Please enter hospital address</div>
+                    </div>
+
+                    <!-- Additional Information -->
+                    <div>
+                        <label for="additionalInfo" class="block text-sm font-medium text-gray-700 mb-2">Additional
+                            Information</label>
+                        <textarea id="additionalInfo" name="additionalInfo" rows="3"
+                            class="form-input rounded-2xl w-full px-4 py-3 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-red-400"
+                            placeholder="Any specific requirements or additional details..."></textarea>
                     </div>
                 </div>
+            </div>
 
-                <!-- Map Embed -->
-                <div>
-                    <h3 class="text-lg font-semibold text-gray-800 mb-4 pb-2 border-b border-gray-200 flex items-center">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 text-red-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
-                        </svg>
-                        Hospital Location
-                    </h3>
-                    
-                    <div class="w-full h-64 bg-gray-200 rounded-xl overflow-hidden">
-                        <iframe 
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.184052376963!2d-73.987614184583!3d40.74844397932681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1635789012345!5m2!1sen!2sus"
-                            width="100%" 
-                            height="100%" 
-                            style="border:0;" 
-                            allowfullscreen="" 
-                            loading="lazy" 
-                            referrerpolicy="no-referrer-when-downgrade"
-                            class="rounded-xl">
-                        </iframe>
-                    </div>
-                </div>
+            <!-- Map Embed -->
+            <div>
+                <h3 class="text-lg font-semibold text-gray-800 mb-4 pb-2 border-b border-gray-200 flex items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 text-red-600" fill="none"
+                        viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
+                    </svg>
+                    Hospital Location
+                </h3>
 
-                <!-- Submit Button -->
-                <div class="text-center pt-6">
-                    <button type="submit" class=" rounded-2xl submit-btn bg-red-600 text-white px-8 py-4  font-medium text-lg flex items-center justify-center mx-auto transform hover:scale-105 transition-all duration-300">
-                        <svg class="w-5 h-5 text-white mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
-                        </svg>
-                        Find Compatible Donors
-                    </button>
-                    <p class="text-gray-500 text-sm mt-4">* Required fields</p>
+                <div class="w-full h-64 bg-gray-200 rounded-xl overflow-hidden">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.184052376963!2d-73.987614184583!3d40.74844397932681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1635789012345!5m2!1sen!2sus"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade" class="rounded-xl">
+                    </iframe>
                 </div>
-            </form>
-        </section>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="text-center pt-6">
+                <button type="submit"
+                    class=" rounded-2xl submit-btn bg-red-600 text-white px-8 py-4  font-medium text-lg flex items-center justify-center mx-auto transform hover:scale-105 transition-all duration-300">
+                    <svg class="w-5 h-5 text-white mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                    </svg>
+                    Find Compatible Donors
+                </button>
+                <p class="text-gray-500 text-sm mt-4">* Required fields</p>
+            </div>
+        </form>
+    </section>
     <!-- Donor Search Results -->
     <section id="donorResults" class="py-20 hidden">
         <div class="max-w-7xl mx-auto px-4">
@@ -245,7 +295,7 @@
             </div>
         </div>
     </section>
-   <!-- Footer -->
+    <!-- Footer -->
     <footer class="bg-black text-white py-12">
         <div class="max-w-7xl mx-auto px-4">
             <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
@@ -265,11 +315,13 @@
                 <div>
                     <h4 class="font-bold mb-4 text-red-600">Quick Links</h4>
                     <div class="space-y-2">
-                        <a href="why-donate.html" class="block text-white font-semibold hover:text-red-500 transition-colors">Why
+                        <a href="why-donate.html"
+                            class="block text-white font-semibold hover:text-red-500 transition-colors">Why
                             Donate</a>
                         <a href="register.html"
                             class="block text-white font-semibold hover:text-red-500 transition-colors">Register</a>
-                        <a href="request.html" class="block text-white font-semibold hover:text-red-500 transition-colors">Find
+                        <a href="request.html"
+                            class="block text-white font-semibold hover:text-red-500 transition-colors">Find
                             Donor</a>
                         <a href="events.html"
                             class="block text-white font-semibold hover:text-red-500 transition-colors">Events</a>
@@ -283,9 +335,11 @@
                             class="block text-white font-semibold hover:text-red-500 transition-colors">Compatibility</a>
                         <a href="awareness.html"
                             class="block text-white font-semibold hover:text-red-500 transition-colors">Awareness</a>
-                        <a href="stories.html" class="block text-white font-semibold hover:text-red-500 transition-colors">Success
+                        <a href="stories.html"
+                            class="block text-white font-semibold hover:text-red-500 transition-colors">Success
                             Stories</a>
-                        <a href="about.html" class="block text-white font-semibold hover:text-red-500 transition-colors">About
+                        <a href="about.html"
+                            class="block text-white font-semibold hover:text-red-500 transition-colors">About
                             Us</a>
                     </div>
                 </div>
@@ -318,7 +372,8 @@
                             </svg>
                         </a>
                     </div>
-                    <a href="contact.html" class="text-white font-semibold hover:text-red-500 transition-colors">Contact Us</a>
+                    <a href="contact.html" class="text-white font-semibold hover:text-red-500 transition-colors">Contact
+                        Us</a>
                 </div>
             </div>
             <!-- copyright  -->
@@ -329,4 +384,5 @@
     </footer>
     <script src="app.js"></script>
 </body>
+
 </html>

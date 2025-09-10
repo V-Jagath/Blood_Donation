@@ -10,6 +10,7 @@
     <meta property="og:title" content="Why Donate Blood? - BloodLife">
     <meta property="og:description"
         content="Discover the incredible benefits of blood donation for both donors and recipients. Learn how your donation saves lives.">
+    <link rel="shortcut icon" href="../Assets/Logo/favicon.ico" type="image/x-icon">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -32,8 +33,10 @@
 </head>
 
 <body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300">
+
     <!-- Navigation -->
-    <nav class=" transparent bg-gradient-to-bl from-gray-500 to-black text-white font-bold sticky top-0 z-50 ">
+    <nav
+        class="shadow-2xl transparent bg-gradient-to-bl from-gray-500 to-black text-white font-bold sticky top-0 z-50 ">
         <div class="">
             <div class="flex items-center justify-between p-5">
                 <div class="flex gap-2 items-center mx-1">
@@ -42,12 +45,11 @@
                     </div>
                     <span class="text-2xl font-extrabold text-white">LifeGuard</span>
                 </div>
-
                 <!-- Desktop Menu -->
                 <div class="hidden md:flex space-x-7">
-                    <a href="index.html" class="nav-link  hover:text-red-500 font-bold ml-12">Home</a>
-                    <a href="why-donate.html"
-                        class="active text-red-600 nav-link nav-link hover:text-red-600 font-bold ">Why Donate</a>
+                    <a href="../index.html" class="nav-link hover:text-red-600 font-bold ml-12">Home</a>
+                    <a href="why-donate.html" class="active text-red-600 nav-link hover:text-red-600 font-bold ">Why
+                        Donate</a>
                     <a href="register.html" class="nav-link hover:text-red-600 font-bold">Register</a>
                     <a href="request.html" class="nav-link hover:text-red-600 font-bold">Find Donor</a>
                     <a href="compatibility.html" class="nav-link hover:text-red-600 font-bold">Compatibility</a>
@@ -57,9 +59,13 @@
                     <a href="about.html" class="nav-link hover:text-red-600 font-bold">About</a>
                     <a href="contact.html" class="nav-link hover:text-red-600 font-bold">Contact</a>
                 </div>
-                <!-- Mobile Menu Button -->
+                <!-- Mobile Menu Toggle -->
+                <!-- Hidden checkbox -->
+                <input type="checkbox" id="menu-toggle" class="hidden peer" />
+
+                <!-- Mobile Menu Button (always visible) -->
                 <label for="menu-toggle"
-                    class="md:hidden p-2 rounded-lg  text-white transition-colors duration-300 cursor-pointer">
+                    class="md:hidden p-2 rounded-lg text-white transition-colors duration-300 cursor-pointer fixed top-4 right-4 z-50 bg-black">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                             d="M4 6h16M4 12h16M4 18h16"></path>
@@ -67,21 +73,25 @@
                 </label>
 
                 <!-- Mobile Menu -->
-                <div class="hidden peer-checked:block pb-4 md:hidden">
-                    <div class="flex flex-col space-y-2">
-                        <a href="index.html" class="hover:text-red-600 font-semibold py-2">Home</a>
+                <div
+                    class="hidden peer-checked:block fixed top-0 left-0 w-3/4 h-screen bg-white shadow-lg z-40 overflow-y-auto md:hidden transition-transform duration-300">
+                    <div class="flex flex-col space-y-2 p-6">
+                        <a href="../index.html" class="nav-link  text-black font-bold py-2">Home</a>
                         <a href="why-donate.html"
-                            class="nav-link active text-red-600 nav-link py-2 hover:text-red-600 font-bold">Why
+                            class="nav-link py-2 text-black active text-red-600 hover:text-red-600 font-bold">Why
                             Donate</a>
-                        <a href="register.html" class="nav-link py-2 hover:text-red-600 font-bold">Register</a>
-                        <a href="request.html" class="nav-link py-2 hover:text-red-600 font-bold">Find Donor</a>
+                        <a href="register.html"
+                            class="nav-link py-2 text-black hover:text-red-600 font-bold">Register</a>
+                        <a href="request.html" class="nav-link py-2 text-black hover:text-red-600 font-bold">Find
+                            Donor</a>
                         <a href="compatibility.html"
-                            class="nav-link py-2 hover:text-red-600 font-bold">Compatibility</a>
-                        <a href="events.html" class="nav-link py-2 hover:text-red-600 font-bold">Events</a>
-                        <a href="awareness.html" class="nav-link py-2 hover:text-red-600 font-bold">Awareness</a>
-                        <a href="stories.html" class="nav-link py-2 hover:text-red-600 font-bold">Stories</a>
-                        <a href="about.html" class="nav-link py-2 hover:text-red-600 font-bold">About</a>
-                        <a href="contact.html" class="nav-link py-2 hover:text-red-600 font-bold">Contact</a>
+                            class="nav-link text-black py-2 hover:text-red-600 font-bold">Compatibility</a>
+                        <a href="events.html" class="nav-link text-black py-2 hover:text-red-600 font-bold">Events</a>
+                        <a href="awareness.html"
+                            class="nav-link text-black py-2 hover:text-red-600 font-bold">Awareness</a>
+                        <a href="stories.html" class="nav-link text-black py-2 hover:text-red-600 font-bold">Stories</a>
+                        <a href="about.html" class="nav-link text-black py-2 hover:text-red-600 font-bold">About</a>
+                        <a href="contact.html" class="nav-link text-black py-2 hover:text-red-600 font-bold">Contact</a>
                     </div>
                 </div>
             </div>
